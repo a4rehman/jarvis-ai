@@ -1,0 +1,16 @@
+COLORS = {
+    "bg": "#070b13",
+    "bg_alt": "#0b111d",
+    "panel": "#0f1624",
+    "panel_alt": "#16202f",
+    "panel_border": "#223041",
+    "accent": "#f5c242",
+    "accent_soft": "#5a4416",
+    "accent_glow": "#ffd166",
+    "text": "#eaf2fb",
+    "muted": "#8ea3b6",
+    "muted_dim": "#5d7184",
+    "danger": "#ff5c7c",
+    "success": "#34d399",
+    "info": "#28d7ff",
+}

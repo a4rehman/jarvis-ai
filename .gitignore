@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+database/*.db
+database/*.log
+assets/screenshots/
+.pytest_cache/
+.mypy_cache/
+.streamlit/secrets.toml
